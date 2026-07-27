@@ -1,0 +1,24 @@
+=== HASIL ANALISIS MODEL - COMMUTEPREDICT ===
+
+Akurasi: 0.778
+
+Confusion Matrix:
+[[4 1]
+ [1 3]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.80      0.80      0.80         5
+           1       0.75      0.75      0.75         4
+
+    accuracy                           0.78         9
+   macro avg       0.78      0.78      0.78         9
+weighted avg       0.78      0.78      0.78         9
+
+Bobot Fitur (pengaruh terhadap risiko keterlambatan):
+jam_berangkat_menit         : -0.424
+durasi_persiapan            : +0.451
+jarak_tempuh_km             : +0.503
+cuaca_hujan                 : +0.545
+akhir_pekan                 : -1.325
